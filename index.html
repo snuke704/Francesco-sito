@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Francesco Agosta</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: rgba(15, 23, 42, 0.72);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #a78bfa;
+      --border: rgba(148, 163, 184, 0.22);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.25), transparent 30%),
+        radial-gradient(circle at bottom right, rgba(167, 139, 250, 0.22), transparent 28%),
+        linear-gradient(135deg, #020617, #0f172a 45%, #111827 100%);
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .page {
+      width: min(920px, 100%);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+    }
+    .hero {
+      padding: 48px 40px 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      color: #bae6fd;
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 16px 0 12px;
+      font-size: clamp(2.2rem, 5vw, 4.3rem);
+      line-height: 1.05;
+    }
+    .subtitle {
+      margin: 0;
+      max-width: 58ch;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.7;
+    }
+    .content {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      padding: 28px 40px 40px;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.5);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--text);
+    }
+    li { margin: 10px 0; line-height: 1.6; }
+    .interest-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .pill {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(167, 139, 250, 0.12));
+      border: 1px solid var(--border);
+      color: #f8fafc;
+      font-weight: 600;
+    }
+    .footer {
+      padding: 0 40px 36px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    @media (max-width: 760px) {
+      .hero, .content, .footer { padding-left: 20px; padding-right: 20px; }
+      .content { grid-template-columns: 1fr; }
+      .interest-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <span class="badge">Pagina personale</span>
+      <h1>Francesco Agosta</h1>
+      <p class="subtitle">
+        Sono uno studente delle superiori di Torino con una forte curiosità per la programmazione,
+        il cloud e lo sviluppo di videogiochi. Mi piace imparare costruendo progetti concreti e
+        scoprendo come funzionano le tecnologie che uso ogni giorno.
+      </p>
+    </section>
+
+    <section class="content">
+      <article class="card">
+        <h2>Breve bio</h2>
+        <ul>
+          <li>Studente delle superiori appassionato di informatica e tecnologia.</li>
+          <li>Mi alleno con Python, SQL, web development e AWS.</li>
+          <li>Mi interessa trasformare le idee in progetti utili e creativi.</li>
+        </ul>
+      </article>
+
+      <aside class="card">
+        <h2>I miei interessi</h2>
+        <div class="interest-grid">
+          <div class="pill">Programmazione</div>
+          <div class="pill">Cloud e AWS</div>
+          <div class="pill">Minecraft</div>
+          <div class="pill">Game development</div>
+          <div class="pill">Automotive</div>
+          <div class="pill">Progetti personali</div>
+        </div>
+      </aside>
+    </section>
+
+    <div class="footer">Tema scuro moderno, realizzato in un solo file HTML con CSS inline.</div>
+  </main>
+</body>
+</html>
